@@ -42,6 +42,8 @@ public class Main {
         novcanaTransakcija(posiljatelj, primatelj, new BigDecimal(200));
 
         novcanaTransakcija(posiljatelj, primatelj, new BigDecimal(200));
+
+        HibernateUtil.shutdown();
     }
 
     private static void kreiranjeRacuna(Account racun) {
